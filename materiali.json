@@ -1,0 +1,27 @@
+{
+  "inglese-5": {
+    "titolo": "Inglese, quinta primaria",
+    "kit": [
+      {"slug": "kit-01", "titolo": "Kit 1 · Hello! Saluti e famiglia"},
+      {"slug": "kit-02", "titolo": "Kit 2 · Descrivere le persone"},
+      {"slug": "kit-03", "titolo": "Kit 3 · Daily routine"},
+      {"slug": "halloween", "titolo": "Kit Halloween"},
+      {"slug": "kit-04", "titolo": "Kit 4 · Materie e orario"},
+      {"slug": "kit-05", "titolo": "Kit 5 · Cibo, negozi e prezzi"},
+      {"slug": "kit-06", "titolo": "Kit 6 · La casa e le preposizioni"},
+      {"slug": "natale", "titolo": "Kit Natale"},
+      {"slug": "kit-07", "titolo": "Kit 7 · Tempo e vestiti"},
+      {"slug": "kit-08", "titolo": "Kit 8 · Present continuous"},
+      {"slug": "san-valentino", "titolo": "Kit San Valentino"},
+      {"slug": "carnevale", "titolo": "Kit Carnevale"},
+      {"slug": "kit-09", "titolo": "Kit 9 · Sport e can"},
+      {"slug": "kit-10", "titolo": "Kit 10 · Città e indicazioni"},
+      {"slug": "kit-11", "titolo": "Kit 11 · Date e ordinali"},
+      {"slug": "pasqua", "titolo": "Kit Pasqua"},
+      {"slug": "kit-12", "titolo": "Kit 12 · Animali e comparativi"},
+      {"slug": "kit-13", "titolo": "Kit 13 · I lavori"},
+      {"slug": "kit-14", "titolo": "Kit 14 · Past simple di be"},
+      {"slug": "fine-anno", "titolo": "Kit Fine anno ed estate"}
+    ]
+  }
+}
