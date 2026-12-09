@@ -6,7 +6,7 @@ Sito: https://lifeschoolfamily.github.io/audio-materiali-lsf/ (GitHub Pages, ram
 ## Indirizzi fissi (non cambiarli mai: sono stampati sui QR)
 - pagina del kit: `https://lifeschoolfamily.github.io/audio-materiali-lsf/<collana>/<kit>/`
 - traccia singola: `.../<collana>/<kit>/#t01`, `#t02` ... (due cifre, uguale al numero sulla scheda)
-- collane: `inglese-5` (kit `kit-01` ... `kit-14`, `halloween`, `natale`, `san-valentino`, `carnevale`, `pasqua`, `fine-anno`)
+- collane: `inglese-5` (pagine tutte in inglese, niente italiano: titoli in `titolo_pagina`) (kit `kit-01` ... `kit-14`, `halloween`, `natale`, `san-valentino`, `carnevale`, `pasqua`, `fine-anno`)
 
 ## Aggiungere audio a un kit
 1. Metti gli mp3 nella cartella del kit con i nomi `t01.mp3`, `t02.mp3` ...

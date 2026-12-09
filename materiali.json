@@ -2,26 +2,108 @@
   "inglese-5": {
     "titolo": "Inglese, quinta primaria",
     "kit": [
-      {"slug": "kit-01", "titolo": "Kit 1 · Hello! Saluti e famiglia"},
-      {"slug": "kit-02", "titolo": "Kit 2 · Descrivere le persone"},
-      {"slug": "kit-03", "titolo": "Kit 3 · Daily routine"},
-      {"slug": "halloween", "titolo": "Kit Halloween"},
-      {"slug": "kit-04", "titolo": "Kit 4 · Materie e orario"},
-      {"slug": "kit-05", "titolo": "Kit 5 · Cibo, negozi e prezzi"},
-      {"slug": "kit-06", "titolo": "Kit 6 · La casa e le preposizioni"},
-      {"slug": "natale", "titolo": "Kit Natale"},
-      {"slug": "kit-07", "titolo": "Kit 7 · Tempo e vestiti"},
-      {"slug": "kit-08", "titolo": "Kit 8 · Present continuous"},
-      {"slug": "san-valentino", "titolo": "Kit San Valentino"},
-      {"slug": "carnevale", "titolo": "Kit Carnevale"},
-      {"slug": "kit-09", "titolo": "Kit 9 · Sport e can"},
-      {"slug": "kit-10", "titolo": "Kit 10 · Città e indicazioni"},
-      {"slug": "kit-11", "titolo": "Kit 11 · Date e ordinali"},
-      {"slug": "pasqua", "titolo": "Kit Pasqua"},
-      {"slug": "kit-12", "titolo": "Kit 12 · Animali e comparativi"},
-      {"slug": "kit-13", "titolo": "Kit 13 · I lavori"},
-      {"slug": "kit-14", "titolo": "Kit 14 · Past simple di be"},
-      {"slug": "fine-anno", "titolo": "Kit Fine anno ed estate"}
-    ]
+      {
+        "slug": "kit-01",
+        "titolo": "Kit 1 · Hello! Saluti e famiglia",
+        "titolo_pagina": "Kit 1 · Hello! Greetings and family"
+      },
+      {
+        "slug": "kit-02",
+        "titolo": "Kit 2 · Descrivere le persone",
+        "titolo_pagina": "Kit 2 · Describing people"
+      },
+      {
+        "slug": "kit-03",
+        "titolo": "Kit 3 · Daily routine",
+        "titolo_pagina": "Kit 3 · Daily routine"
+      },
+      {
+        "slug": "halloween",
+        "titolo": "Kit Halloween",
+        "titolo_pagina": "Halloween"
+      },
+      {
+        "slug": "kit-04",
+        "titolo": "Kit 4 · Materie e orario",
+        "titolo_pagina": "Kit 4 · School subjects and timetable"
+      },
+      {
+        "slug": "kit-05",
+        "titolo": "Kit 5 · Cibo, negozi e prezzi",
+        "titolo_pagina": "Kit 5 · Food, shops and prices"
+      },
+      {
+        "slug": "kit-06",
+        "titolo": "Kit 6 · La casa e le preposizioni",
+        "titolo_pagina": "Kit 6 · My house: where is it?"
+      },
+      {
+        "slug": "natale",
+        "titolo": "Kit Natale",
+        "titolo_pagina": "Christmas"
+      },
+      {
+        "slug": "kit-07",
+        "titolo": "Kit 7 · Tempo e vestiti",
+        "titolo_pagina": "Kit 7 · Weather and clothes"
+      },
+      {
+        "slug": "kit-08",
+        "titolo": "Kit 8 · Present continuous",
+        "titolo_pagina": "Kit 8 · What are you doing?"
+      },
+      {
+        "slug": "san-valentino",
+        "titolo": "Kit San Valentino",
+        "titolo_pagina": "Valentine's Day"
+      },
+      {
+        "slug": "carnevale",
+        "titolo": "Kit Carnevale",
+        "titolo_pagina": "Carnival"
+      },
+      {
+        "slug": "kit-09",
+        "titolo": "Kit 9 · Sport e can",
+        "titolo_pagina": "Kit 9 · Sports: I can!"
+      },
+      {
+        "slug": "kit-10",
+        "titolo": "Kit 10 · Città e indicazioni",
+        "titolo_pagina": "Kit 10 · My town: directions"
+      },
+      {
+        "slug": "kit-11",
+        "titolo": "Kit 11 · Date e ordinali",
+        "titolo_pagina": "Kit 11 · Dates and ordinal numbers"
+      },
+      {
+        "slug": "pasqua",
+        "titolo": "Kit Pasqua",
+        "titolo_pagina": "Easter"
+      },
+      {
+        "slug": "kit-12",
+        "titolo": "Kit 12 · Animali e comparativi",
+        "titolo_pagina": "Kit 12 · Animals: bigger, smaller"
+      },
+      {
+        "slug": "kit-13",
+        "titolo": "Kit 13 · I lavori",
+        "titolo_pagina": "Kit 13 · Jobs"
+      },
+      {
+        "slug": "kit-14",
+        "titolo": "Kit 14 · Past simple di be",
+        "titolo_pagina": "Kit 14 · I was, you were"
+      },
+      {
+        "slug": "fine-anno",
+        "titolo": "Kit Fine anno ed estate",
+        "titolo_pagina": "End of the year: summer!"
+      }
+    ],
+    "lingua": "en",
+    "titolo_pagina": "English · 5"
   }
 }

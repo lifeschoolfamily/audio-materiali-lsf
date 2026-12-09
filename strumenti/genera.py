@@ -21,12 +21,23 @@ def e(s):
     return html.escape(str(s))
 
 
-def pagina(titolo, corpo, prof, sottotitolo="Life School Family"):
+TESTI = {
+    "it": {"aiuto": "Trova il numero che vedi sulla scheda e premi ▶", "presto": "Presto qui 🎈",
+           "vuoto": "Gli audio di questo kit arrivano presto 🎈", "capo": "↺ Da capo", "lento": "🐢 Piano",
+           "voce": "Voce di Mary", "tutti": "tutti gli audio"},
+    "en": {"aiuto": "Find your number 🔢 and press ▶ 🎧", "presto": "Soon 🎈",
+           "vuoto": "Coming soon 🎈", "capo": "↺ Again", "lento": "🐢 Slow",
+           "voce": "Mary's voice", "tutti": "all audio"},
+}
+
+
+def pagina(titolo, corpo, prof, sottotitolo="Life School Family", lingua="it"):
+    T = TESTI[lingua]
     css = "../" * prof + "assets/stile.css"
     js = "../" * prof + "assets/lettore.js"
     home = "../" * prof or "./"
     return f"""<!DOCTYPE html>
-<html lang="it">
+<html lang="{lingua}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -39,7 +50,7 @@ def pagina(titolo, corpo, prof, sottotitolo="Life School Family"):
 <main>
 {corpo}
 </main>
-<footer>Voce di Mary · <a href="{home}">tutti gli audio</a> · <a href="https://lifeschoolfamily.github.io/">Life School Family</a></footer>
+<footer>{T["voce"]} · <a href="{home}">{T["tutti"]}</a> · <a href="https://lifeschoolfamily.github.io/">Life School Family</a></footer>
 <script src="{js}"></script>
 </body>
 </html>
@@ -51,7 +62,8 @@ def versione(path):
         return hashlib.sha1(f.read()).hexdigest()[:8]
 
 
-def pagina_kit(collana, kit):
+def pagina_kit(collana, kit, lingua="it"):
+    T = TESTI[lingua]
     cartella = os.path.join(RADICE, collana, kit["slug"])
     os.makedirs(cartella, exist_ok=True)
     tj = os.path.join(cartella, "tracce.json")
@@ -66,19 +78,19 @@ def pagina_kit(collana, kit):
             righe.append(
                 f'<section class="traccia" id="{tid}" data-src="{tid}.mp3?v={versione(mp3)}">'
                 f'{testa}<div class="barra"><span></span></div>'
-                f'<div class="tasti"><button class="ripeti">↺ Da capo</button>'
-                f'<button class="lento" aria-pressed="false">🐢 Piano</button></div></div>'
+                f'<div class="tasti"><button class="ripeti">{T["capo"]}</button>'
+                f'<button class="lento" aria-pressed="false">{T["lento"]}</button></div></div>'
                 f'<button class="play" aria-label="Ascolta">▶</button></section>')
         else:
             righe.append(f'<section class="traccia" id="{tid}">{testa}</div>'
-                         f'<div class="presto">Presto qui 🎈</div></section>')
+                         f'<div class="presto">{T["presto"]}</div></section>')
     if righe:
-        corpo = ('<p class="aiuto">Trova il numero che vedi sulla scheda e premi ▶</p>\n'
+        corpo = (f'<p class="aiuto">{T["aiuto"]}</p>\n'
                  + "\n".join(righe))
     else:
-        corpo = '<p class="aiuto">Gli audio di questo kit arrivano presto 🎈</p>'
+        corpo = f'<p class="aiuto">{T["vuoto"]}</p>'
     with open(os.path.join(cartella, "index.html"), "w", encoding="utf-8") as f:
-        f.write(pagina(kit["titolo"], corpo, 2))
+        f.write(pagina(kit.get("titolo_pagina", kit["titolo"]), corpo, 2, lingua=lingua))
 
 
 def tutte_le_pagine():
@@ -87,11 +99,11 @@ def tutte_le_pagine():
     for collana, dati in materiali.items():
         voci = []
         for kit in dati["kit"]:
-            pagina_kit(collana, kit)
-            voci.append(f'<a href="{e(kit["slug"])}/">{e(kit["titolo"])}</a>')
+            pagina_kit(collana, kit, dati.get("lingua", "it"))
+            voci.append(f'<a href="{e(kit["slug"])}/">{e(kit.get("titolo_pagina", kit["titolo"]))}</a>')
         os.makedirs(os.path.join(RADICE, collana), exist_ok=True)
         with open(os.path.join(RADICE, collana, "index.html"), "w", encoding="utf-8") as f:
-            f.write(pagina(dati["titolo"], '<nav class="elenco">' + "\n".join(voci) + "</nav>", 1))
+            f.write(pagina(dati.get("titolo_pagina", dati["titolo"]), '<nav class="elenco">' + "\n".join(voci) + "</nav>", 1, lingua=dati.get("lingua", "it")))
         voci_home.append(f'<a href="{e(collana)}/">{e(dati["titolo"])}'
                          f'<small>{len(dati["kit"])} kit</small></a>')
     corpo = ('<p class="aiuto">Qui ci sono gli audio delle schede, letti da Mary. '
